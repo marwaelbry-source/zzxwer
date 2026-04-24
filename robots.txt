@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://marwaelbry-source.github.io/zzxwer/sitemap.xml
